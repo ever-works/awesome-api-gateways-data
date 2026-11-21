@@ -1,0 +1,13 @@
+name: "Envoy Gateway"
+description: "Envoy Gateway is an open-source project that implements the Kubernetes Gateway API using Envoy as the data plane. It manages ingress and API traffic for Kubernetes clusters and is maintained by the Envoy community."
+source_url: "https://gateway.envoyproxy.io/"
+category: "Kubernetes Gateway API"
+tags:
+  - "open-source"
+  - "kubernetes"
+  - "gateway-api"
+  - "envoy"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/gateway.envoyproxy.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gateway.envoyproxy.io/>\n- Repository: <https://github.com/envoyproxy/gateway>\n\nLicense: Apache 2.0.\n"
+updated_at: "2026-11-21 01:50"

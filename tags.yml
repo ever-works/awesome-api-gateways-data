@@ -1,0 +1,48 @@
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: free-plan
+  name: "Free Plan"
+- id: freemium
+  name: "Freemium"
+- id: enterprise
+  name: "Enterprise"
+- id: api
+  name: "API"
+- id: gateway
+  name: "Gateway"
+- id: cloud-native
+  name: "Cloud-Native"
+- id: api-management
+  name: "API Management"
+- id: managed
+  name: "Managed"
+- id: cloud
+  name: "Cloud"
+- id: developer-experience
+  name: "Developer Experience"
+- id: paid
+  name: "Paid"
+- id: aws
+  name: "AWS"
+- id: serverless
+  name: "Serverless"
+- id: azure
+  name: "Azure"
+- id: google-cloud
+  name: "Google Cloud"
+- id: kubernetes
+  name: "Kubernetes"
+- id: gateway-api
+  name: "Gateway API"
+- id: envoy
+  name: "Envoy"
+- id: integration
+  name: "Integration"
+- id: hybrid-cloud
+  name: "Hybrid Cloud"
+- id: governance
+  name: "Governance"
+- id: edge
+  name: "Edge"

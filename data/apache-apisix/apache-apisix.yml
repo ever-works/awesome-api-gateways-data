@@ -1,0 +1,13 @@
+name: "Apache APISIX"
+description: "Apache APISIX is a cloud-native API gateway under the Apache Software Foundation, built on OpenResty and etcd. It supports dynamic routing, plugins, and is designed for high-performance microservices traffic management."
+source_url: "https://apisix.apache.org/"
+category: "Open-Source Gateways"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+  - "cloud-native"
+icon_url: "https://icons.duckduckgo.com/ip3/apisix.apache.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://apisix.apache.org/>\n- Repository: <https://github.com/apache/apisix>\n\nLicense: Apache 2.0.\n"
+updated_at: "2026-11-21 01:50"

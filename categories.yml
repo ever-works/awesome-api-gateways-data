@@ -1,0 +1,12 @@
+- id: open-source-gateways
+  name: "Open-Source Gateways"
+- id: managed-cloud-gateways
+  name: "Managed / Cloud Gateways"
+- id: api-management-suites
+  name: "API Management Suites"
+- id: kubernetes-gateway-api
+  name: "Kubernetes Gateway API"
+- id: developer-portals
+  name: "Developer Portals"
+- id: ai-gateways
+  name: "AI Gateways"
