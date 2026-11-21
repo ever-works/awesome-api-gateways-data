@@ -1,18 +1,21 @@
-company_name: "Awesome API Gateways"
+company_name: Awesome API Gateways
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome API Gateways"
-initial_prompt: "A curated directory of API gateways and API-management platforms, open source and managed. Include products such as Kong, Tyk, Apache APISIX, KrakenD, Gravitee, Zuplo, AWS API Gateway, Azure API Management, Google Apigee, Envoy Gateway, Traefik, WSO2 API Manager, plus other notable commercial and open-source options. Categories: Open-Source Gateways, Managed / Cloud Gateways, API Management Suites, Kubernetes Gateway API, Developer Portals, AI Gateways. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-api-gateways-website"
-company_website: "https://api-gateways.ever.works"
+name: Awesome API Gateways
+initial_prompt: "A curated directory of API gateways and API-management
+  platforms, open source and managed. Include products such as Kong, Tyk, Apache
+  APISIX, KrakenD, Gravitee, Zuplo, AWS API Gateway, Azure API Management,
+  Google Apigee, Envoy Gateway, Traefik, WSO2 API Manager, plus other notable
+  commercial and open-source options. Categories: Open-Source Gateways, Managed
+  / Cloud Gateways, API Management Suites, Kubernetes Gateway API, Developer
+  Portals, AI Gateways. For every item capture the official website, a short
+  factual description, pricing model (free, freemium, paid, open source),
+  deployment (cloud or self-hosted), key features and integrations."
+website_repo: ever-works/awesome-api-gateways-website
+company_website: https://api-gateways.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -29,3 +32,5 @@ custom_menu:
   header: []
   footer: []
 version: 0.1.0
+activity_sync:
+  mode: pull
