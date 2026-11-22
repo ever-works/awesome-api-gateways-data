@@ -1,0 +1,56 @@
+name: Hoppscotch
+description: Hoppscotch is an open-source API development ecosystem that
+  provides a lightweight, real-time API request builder and client. It features
+  a user-friendly interface, multi-platform support, and real-time collaboration
+  capabilities for designing and testing APIs. The tool is available as a web
+  application and desktop client, with a freemium pricing model.
+source_url: https://hoppscotch.io
+category: Developer Portals
+tags:
+  - Open Source
+  - Freemium
+  - API
+  - Developer Experience
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hoppscotch is an open-source API development ecosystem that helps developers
+  design, test, and manage APIs with a lightweight and real-time interface.
+
+
+  ## Features
+
+
+  - User-Friendly Interface: Clean, minimalist API request builder
+
+  - Open Source: MIT license, community-driven development
+
+  - Multi-Platform Support: Web app, desktop clients, and mobile support
+
+  - Real-Time Collaboration: Team workspaces and shared API collections
+
+  - Request Builder: Support for REST, GraphQL, WebSocket, and more
+
+  - Environment Variables: Manage variables across different environments
+
+  - API Documentation: Generate and share API documentation
+
+  - Import/Export: Support for Postman collections, OpenAPI, and more
+
+
+  ## Pricing
+
+
+  - Free: Core features for individual developers
+
+  - Pro: Paid plan with advanced team features
+
+
+  ## Deployment
+
+
+  Web-based application with desktop clients; self-hosted option available.
+brand: Hoppscotch
+updated_at: 2026-11-22 03:05

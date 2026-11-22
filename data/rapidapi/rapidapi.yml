@@ -1,0 +1,55 @@
+name: RapidAPI
+description: RapidAPI is an API marketplace for finding and connecting to the
+  world's top APIs. It provides a unified platform for developers to discover,
+  test, and integrate APIs with unified billing and a testing environment. The
+  platform supports a wide variety of APIs across different categories and
+  offers both free and paid API access.
+source_url: https://rapidapi.com
+category: Developer Portals
+tags:
+  - API
+  - Marketplace
+  - Freemium
+featured: false
+markdown: >-
+  ## Overview
+
+
+  RapidAPI is the world's largest API marketplace, enabling developers to find,
+  connect to, and manage APIs from a single platform.
+
+
+  ## Features
+
+
+  - Wide Variety of APIs: Thousands of APIs across multiple categories
+
+  - Unified Billing: Single bill for all API subscriptions
+
+  - Ease of Integration: SDKs and code snippets in multiple languages
+
+  - Testing Environment: Built-in API testing console
+
+  - API Analytics: Monitor usage and performance
+
+  - Developer Portal: Documentation and developer tools for API providers
+
+  - RapidAPI Studio: Collaborative API development environment
+
+
+  ## Pricing
+
+
+  - Free tier with limited API calls
+
+  - Paid plans based on API usage and provider pricing
+
+  - Enterprise: Custom plans for large organizations
+
+
+  ## Deployment
+
+
+  Cloud-hosted platform.
+brand: RapidAPI
+updated_at: 2026-11-22 03:05

@@ -1,0 +1,31 @@
+name: Graphweaver
+description: Turns multiple data sources into a single GraphQL API. Open source
+  project released under MIT license for self-hosted deployment.
+source_url: https://github.com/exogte/graphweaver
+category: Open-Source Gateways
+tags:
+  - Open Source
+  - Self-Hosted
+  - GraphQL
+  - API
+featured: false
+markdown: |-
+  ## Overview
+
+  Graphweaver turns multiple data sources into a single GraphQL API.
+
+  ## License
+
+  MIT
+
+  ## Deployment
+
+  Self-hosted.
+
+  ## Repository
+
+  GitHub: https://github.com/exogte/graphweaver (557 stars)
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-22 03:05

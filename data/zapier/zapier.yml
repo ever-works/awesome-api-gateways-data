@@ -1,0 +1,55 @@
+name: Zapier
+description: Zapier is an automation platform that connects over 1000 apps to
+  automate workflows without coding. It enables users to create integrations
+  between popular web applications, set up custom automations, and scale
+  workflows as needed. The platform offers a free tier with paid plans for
+  higher task volumes and premium features.
+source_url: https://zapier.com
+category: API Management Suites
+tags:
+  - Integration
+  - Automation
+  - Freemium
+  - Paid
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Zapier is an automation platform that lets you connect the apps you use every
+  day to automate your work and be more productive. It supports 1000+ apps with
+  easy integrations.
+
+
+  ## Features
+
+
+  - Ease of Use: No-code visual workflow builder
+
+  - Wide Range of Integrations: 1000+ app connections
+
+  - Custom Automation: Multi-step workflows with conditional logic
+
+  - Scalability: Plans for individuals, teams, and enterprises
+
+  - App Triggers and Actions: Event-based automation between services
+
+
+  ## Pricing
+
+
+  - Free: Limited tasks for basic automation
+
+  - Starter: Paid plan for individuals
+
+  - Professional: Advanced workflows for teams
+
+  - Team and Company: Enterprise plans with admin controls
+
+
+  ## Deployment
+
+
+  Cloud-hosted SaaS platform.
+brand: Zapier
+updated_at: 2026-11-22 03:05

@@ -1,0 +1,31 @@
+name: DreamFactory
+description: Turns any SQL/NoSQL/Structured data into RESTful API. Open source
+  platform released under Apache-2.0 license with Docker and Kubernetes support
+  for self-hosted deployment.
+source_url: https://github.com/dreamfactorysoftware/dreamfactory
+category: API Management Suites
+tags:
+  - Open Source
+  - Self-Hosted
+  - API
+featured: false
+markdown: |-
+  ## Overview
+
+  DreamFactory turns any SQL/NoSQL/Structured data into RESTful API.
+
+  ## License
+
+  Apache-2.0
+
+  ## Deployment
+
+  Self-hosted via Docker and Kubernetes.
+
+  ## Repository
+
+  GitHub: https://github.com/dreamfactorysoftware/dreamfactory (1,789 stars)
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-22 03:05

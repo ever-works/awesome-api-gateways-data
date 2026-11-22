@@ -1,0 +1,55 @@
+name: cURL
+description: cURL is a computer software project providing a library and
+  command-line tool for transferring data using various network protocols. It is
+  versatile, cross-platform, and designed for command-line usage and automation.
+  The project is open source and widely used for API testing, data transfer, and
+  scripting.
+source_url: https://curl.se
+category: Developer Portals
+tags:
+  - Open Source
+  - CLI
+  - API
+featured: false
+markdown: >-
+  ## Overview
+
+
+  cURL is a command-line tool and library for transferring data with URLs,
+  supporting a wide range of network protocols including HTTP, HTTPS, FTP, FTPS,
+  SMTP, and more.
+
+
+  ## Features
+
+
+  - Versatility: Supports over 25 different network protocols
+
+  - Cross-Platform: Available on Linux, macOS, Windows, and many other operating
+  systems
+
+  - Command-Line Usage: Designed for scripting and automation
+
+  - Automation: Ideal for CI/CD pipelines and automated workflows
+
+  - libcurl: C library for integrating transfer capabilities into applications
+
+  - SSL/TLS: Secure connections with certificate support
+
+  - Authentication: Support for multiple authentication methods
+
+  - Open Source: Available under the cURL license (MIT-style)
+
+
+  ## Pricing
+
+
+  - Free and open source
+
+
+  ## Deployment
+
+
+  Command-line tool and library; source code available for self-compilation.
+brand: cURL
+updated_at: 2026-11-22 03:05

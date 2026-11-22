@@ -1,0 +1,39 @@
+name: Svix
+description: Webhooks as a service that makes it super easy for API providers to
+  send webhooks. Released under MIT license with Docker support for self-hosted
+  deployment.
+source_url: https://github.com/svix/svix-webhooks
+category: Open-Source Gateways
+tags:
+  - Open Source
+  - Self-Hosted
+  - Webhooks
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Svix provides webhooks as a service that makes it super easy for API providers
+  to send webhooks.
+
+
+  ## License
+
+
+  MIT
+
+
+  ## Deployment
+
+
+  Self-hosted via Docker.
+
+
+  ## Repository
+
+
+  GitHub: https://github.com/svix/svix-webhooks (3,488 stars)
+brand: null
+brand_logo_url: null
+images: []
+updated_at: 2026-11-22 03:05
