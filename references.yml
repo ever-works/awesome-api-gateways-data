@@ -1,10 +1,69 @@
-- url: "https://awesome-selfhosted.net/tags/software-development---api-management.html"
-  title: "awesome-selfhosted — Software Development - API Management"
-- url: "https://www.opensourcealternative.to/category/api-platform"
-  title: "OpenSourceAlternative.to — API Platform"
-- url: "https://www.saashub.com/best-api-tools-software"
-  title: "SaaSHub — API Tools"
-- url: "https://github.com/topics/api-gateway"
-  title: "GitHub topic — `api-gateway` (8,515 repos)"
-- url: "https://github.com/topics/api-management"
-  title: "GitHub topic — `api-management` (740 repos)"
+- url: https://awesome-selfhosted.net/tags/software-development---api-management.html
+  normalized_url: https://awesome-selfhosted.net/tags/software-development---api-management.html
+  first_seen_at: 2026-11-22T02:52:12.728Z
+  last_attempted_at: 2026-11-22T02:52:12.728Z
+  last_success_at: 2026-11-22T02:52:12.728Z
+  status: success
+  items_created: 9
+  pipeline: agent-pipeline
+- url: https://github.com/topics/api-gateway
+  normalized_url: https://github.com/topics/api-gateway
+  first_seen_at: 2026-11-22T02:57:59.259Z
+  last_attempted_at: 2026-11-22T02:57:59.259Z
+  last_success_at: 2026-11-22T02:57:59.259Z
+  status: success
+  items_created: 2
+  pipeline: agent-pipeline
+- url: https://github.com/topics/api-management
+  normalized_url: https://github.com/topics/api-management
+  first_seen_at: 2026-11-22T03:02:18.669Z
+  last_attempted_at: 2026-11-22T03:02:18.669Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://github.com/topics/api-management"
+- url: https://konghq.com/products/kong-gateway
+  normalized_url: https://konghq.com/products/kong-gateway
+  first_seen_at: 2026-11-22T03:02:54.065Z
+  last_attempted_at: 2026-11-22T03:02:54.065Z
+  last_success_at: 2026-11-22T03:02:54.065Z
+  status: success
+  items_created: 1
+  pipeline: agent-pipeline
+- url: https://tyk.io
+  normalized_url: https://tyk.io/
+  first_seen_at: 2026-11-22T03:03:23.724Z
+  last_attempted_at: 2026-11-22T03:03:23.724Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://tyk.io"
+- url: https://tyk.io/api-gateway
+  normalized_url: https://tyk.io/api-gateway
+  first_seen_at: 2026-11-22T03:03:47.963Z
+  last_attempted_at: 2026-11-22T03:03:47.963Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://tyk.io/api-gateway"
+- url: https://www.opensourcealternative.to/category/api-platform
+  normalized_url: https://www.opensourcealternative.to/category/api-platform
+  first_seen_at: 2026-11-22T02:52:37.203Z
+  last_attempted_at: 2026-11-22T02:52:37.203Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://www.opensourcealternative.to/category/api-platform"
+- url: https://www.saashub.com/best-api-tools-software
+  normalized_url: https://www.saashub.com/best-api-tools-software
+  first_seen_at: 2026-11-22T02:54:56.372Z
+  last_attempted_at: 2026-11-22T02:54:56.372Z
+  last_success_at: 2026-11-22T02:54:56.372Z
+  status: success
+  items_created: 10
+  pipeline: agent-pipeline

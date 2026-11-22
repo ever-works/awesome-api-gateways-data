@@ -1,48 +1,78 @@
 - id: open-source
-  name: "Open Source"
+  name: Open Source
 - id: self-hosted
-  name: "Self-Hosted"
+  name: Self Hosted
 - id: free-plan
-  name: "Free Plan"
+  name: Free Plan
 - id: freemium
-  name: "Freemium"
+  name: Freemium
 - id: enterprise
-  name: "Enterprise"
+  name: Enterprise
 - id: api
-  name: "API"
+  name: API
 - id: gateway
-  name: "Gateway"
+  name: Gateway
 - id: cloud-native
-  name: "Cloud-Native"
+  name: Cloud-Native
 - id: api-management
-  name: "API Management"
+  name: API Management
 - id: managed
-  name: "Managed"
+  name: Managed
 - id: cloud
-  name: "Cloud"
+  name: Cloud
 - id: developer-experience
-  name: "Developer Experience"
+  name: Developer Experience
 - id: paid
-  name: "Paid"
+  name: Paid
 - id: aws
-  name: "AWS"
+  name: AWS
 - id: serverless
-  name: "Serverless"
+  name: Serverless
 - id: azure
-  name: "Azure"
+  name: Azure
 - id: google-cloud
-  name: "Google Cloud"
+  name: Google Cloud
 - id: kubernetes
-  name: "Kubernetes"
+  name: Kubernetes
 - id: gateway-api
-  name: "Gateway API"
+  name: Gateway API
 - id: envoy
-  name: "Envoy"
+  name: Envoy
 - id: integration
-  name: "Integration"
+  name: Integration
 - id: hybrid-cloud
-  name: "Hybrid Cloud"
+  name: Hybrid Cloud
 - id: governance
-  name: "Governance"
+  name: Governance
 - id: edge
-  name: "Edge"
+  name: Edge
+- id: java
+  name: Java
+- id: api-gateway
+  name: Api Gateway
+- id: cli
+  name: CLI
+- id: python
+  name: Python
+- id: web-framework
+  name: Web Framework
+- id: ai-powered
+  name: AI Powered
+- id: graphql
+  name: GraphQL
+- id: nginx-based
+  name: NGINX Based
+- id: llm
+  name: Llm
+- id: mac
+  name: Mac
+- id: client
+  name: Client
+- id: marketplace
+  name: Marketplace
+- id: webhooks
+  name: Webhooks
+- id: mcp
+  name: MCP
+- id: automation
+  name: Automation
