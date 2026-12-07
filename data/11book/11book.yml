@@ -1,0 +1,12 @@
+name: "11book"
+description: "11book is a pay-as-you-go API gateway with one key for Claude, GPT, Gemini and Grok models through OpenAI- and Anthropic-compatible endpoints, aimed at coding tools such as Claude Code, Codex CLI and Gemini CLI. Usage is billed per token in USD from a prepaid balance that does not expire, and each request's usage and charge is recorded."
+source_url: "https://11book.ai/"
+category: "AI Gateways"
+tags:
+  - "paid"
+  - "api"
+  - "llm"
+  - "gateway"
+icon_url: "https://icons.duckduckgo.com/ip3/11book.ai.ico"
+markdown: "## Pricing\n\nPaid, pay-as-you-go. Prepaid USD balance that does not expire; no monthly fee.\n\n## Links\n\n- Website: <https://11book.ai/>\n- API docs: <https://11book.ai/docs/api>\n"
+updated_at: "2026-12-07 17:40"
