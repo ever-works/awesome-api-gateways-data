@@ -1,0 +1,12 @@
+name: MixAI
+description: MixAI is a hosted API gateway for DeepSeek, Qwen, Claude and GPT models. Developers can compare pricing across routing groups and check which request formats each model supports.
+source_url: https://imixai.xyz/
+category: AI Gateways
+tags:
+  - paid
+  - api
+  - llm
+  - managed
+featured: false
+markdown: "## Pricing\n\nPaid, with usage-based charges. The public catalog shows pricing by model and routing group.\n\n## Integration\n\nUse a MixAI key and the base URL `https://imixai.xyz/v1` with an OpenAI-compatible client. Check the endpoint types for the selected model before sending requests.\n\n## Links\n\n- [Website](https://imixai.xyz/)\n- [Model catalog](https://imixai.xyz/pricing)\n"
+updated_at: "2026-12-22 15:54"
